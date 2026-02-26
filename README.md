@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Nandan
 
-<!--
-**nandanrr/nandanrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Science Engineering Student  
+💻 Full Stack Developer  
+🚀 Java & DSA | HTML | CSS | JavaScript | SQL | AI Automation  
 
-Here are some ideas to get you started:
+------------------------------------------------------------------
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- Passionate about building scalable, real-world solutions  
+- Strong interest in Data Structures & Algorithms  
+- Exploring AI Automation and modern web technologies  
+- Actively preparing for internships & placements  
+
+------------------------------------------------------------------
+
+## 🛠 Skills & Technologies
+
+### 💻 Programming Languages
+- Java  
+- JavaScript  
+- SQL  
+
+### 🌐 Web Technologies
+- HTML  
+- CSS  
+
+### 📚 Core Areas
+- Data Structures & Algorithms  
+- Problem Solving  
+- Object-Oriented Programming  
+ 
+------------------------------------------------------------------
+
+## 📌 Current Focus
+
+- Improving problem-solving skills through Java & DSA  
+- Building consistent coding habits  
+- Strengthening fundamentals  
+
+------------------------------------------------------------------
+
+⭐ Always learning. Always improving.
