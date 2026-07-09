@@ -24,7 +24,8 @@
 
 ### 🌐 Web Technologies
 - HTML  
-- CSS  
+- CSS
+- React 
 
 ### 📚 Core Areas
 - Data Structures & Algorithms  
